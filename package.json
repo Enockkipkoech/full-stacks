@@ -1,0 +1,29 @@
+{
+  "name": "node_in_practice",
+  "version": "1.0.0",
+  "description": "Node in practice text book practice exercises",
+  "keywords": [
+    "Backend",
+    "Front-end",
+    "React",
+    "Next",
+    "Perisma",
+    "Nodejs",
+    "Typescript"
+  ],
+  "homepage": "https://github.com/Enockkipkoech/full-stacks#readme",
+  "bugs": {
+    "url": "https://github.com/Enockkipkoech/full-stacks/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Enockkipkoech/full-stacks.git"
+  },
+  "license": "ISC",
+  "author": "Enockkipkoech",
+  "type": "commonjs",
+  "main": "index.ts",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
